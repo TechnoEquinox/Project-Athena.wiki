@@ -20,10 +20,10 @@ Only an **admin** can:
 
 A navigator's login is tied to their navigator record, so appointments and calls they log default to them.
 
-## Deleting is reversible for a while
+## Deleting is reversible
 
 When a record is deleted, Athena hides it instead of erasing it. An admin can restore it for 30 days. After that it is removed permanently.
 
 ## Sessions
 
-You are signed out automatically after a period of inactivity, and after a maximum session length even if you stay active.
+You are signed out automatically after a period of inactivity (30 minutes), and after a maximum session length (8 hours) even if you stay active.

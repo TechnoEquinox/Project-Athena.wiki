@@ -22,6 +22,6 @@ The full list of pages is in the sidebar.
 
 ## Project links
 
-- [Source code and releases](https://github.com/<your-username>/Project-Athena)
-- [Report a bug or request a feature](https://github.com/<your-username>/Project-Athena/issues)
+- [Source code and releases](https://github.com/TechnoEquinox/Project-Athena)
+- [Report a bug or request a feature](https://github.com/TechnoEquinox/Project-Athena/issues)
 - License: GNU AGPL-3.0, free to use, study, and share, and it stays open source
