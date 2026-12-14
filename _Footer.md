@@ -1,0 +1,1 @@
+Project Athena · [Source](https://github.com/TechnoEquinox/Project-Athena) · [Issues](https://github.com/TechnoEquinox/Project-Athena/issues) · AGPL-3.0
