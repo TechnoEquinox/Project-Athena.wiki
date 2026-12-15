@@ -6,7 +6,7 @@ Project Athena is free, open source CRM software for Connecticut public librarie
 
 ## Watch first
 
-- **Athena Overview** - A tour for Digital Navigators and their Managers who are considering using Project Athena
+- [**Athena Overview**](https://www.youtube.com/watch?v=8GgJpcB35DI) - A tour for Digital Navigators and their Managers who are considering using Project Athena
 - **Athena Admin Overview** - An administrative tour for future Admins and their Managers who are considering using Project Athena
 
 ## Where to start
